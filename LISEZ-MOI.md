@@ -14,14 +14,11 @@ Copiez tout le dossier sur le PC (clé USB par exemple), puis double-cliquez sur
 
 ### Sur Android et iPhone
 
-Un téléphone n'accepte d'installer l'application que depuis une adresse web sécurisée (https). Il faut donc la déposer une fois sur un hébergeur gratuit :
-
-1. Sur votre ordinateur, ouvrez <https://app.netlify.com/drop> et créez un compte gratuit.
-2. Faites glisser le dossier `app` dans la page. Vous recevez une adresse en `https://…netlify.app`.
-3. Ouvrez cette adresse sur le téléphone :
+1. Sur le téléphone, ouvrez <https://rdsa.alwaysdata.net/septante/>.
+2. Installez-la :
    - **Android (Chrome)** : menu ⋮, puis « Installer l'application » ;
    - **iPhone (Safari)** : bouton Partager, puis « Sur l'écran d'accueil ».
-4. Ouvrez l'application installée, puis Réglages. Attendez le message « Toute la Bible est sur cet appareil » (environ 30 Mo). Ensuite, elle fonctionne sans Internet.
+3. Ouvrez l'application installée, puis Réglages. Attendez le message « Toute la Bible est sur cet appareil » (environ 30 Mo). Ensuite, elle fonctionne sans Internet.
 
 Cette adresse est publique : toute personne qui la connaît peut lire la Bible avec l'application. Vos notes, elles, ne quittent jamais votre appareil.
 
@@ -77,3 +74,11 @@ python3 outils/3_verifier.py
 Après une modification publiée, augmentez le numéro dans `app/version.js` pour que les téléphones se mettent à jour.
 
 Le prompt qui décrit tout le projet est dans [PROMPT_MAITRE.md](PROMPT_MAITRE.md).
+
+## Site en ligne
+
+Adresse : <https://rdsa.alwaysdata.net/septante/>
+
+- Lancer `./Publier.sh` envoie les changements sur GitHub (`D-O-Dev/septante`).
+- Une tâche planifiée d'alwaysdata récupère GitHub toutes les 5 minutes dans `/home/rdsa/septante`. Le site sert le dossier `app`.
+- Ne modifiez pas les fichiers directement sur le serveur : la mise à jour automatique s'arrêterait.
