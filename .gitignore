@@ -1,0 +1,5 @@
+.claude/
+sources/
+__pycache__/
+*.pyc
+septante-*.json
